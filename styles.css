@@ -109,3 +109,13 @@ h1{font-size:clamp(24px,3vw,36px);letter-spacing:-.035em;font-weight:700}
 @media(max-width:560px){.header-inner{gap:9px;padding-inline:16px}.brand{gap:7px;font-size:13px}.brand-mark{width:34px;height:34px}.header-actions{gap:6px}.theme-toggle,.menu-toggle{width:35px;height:35px}.nav-cta{padding:8px 10px;font-size:12px}.nav-cta span{display:none}.hero{padding-block:48px 48px}.hero-headline{font-size:48px}.focus-card{border-radius:19px}.focus-list{grid-template-columns:1fr}.focus-summary{margin-block:22px}.section-shell{padding-inline:20px}main>.section-shell:not(.hero){padding-block:45px}.heading-row{align-items:flex-start;flex-direction:column;gap:12px}.role{grid-template-columns:1fr;padding:20px;gap:10px}.role-main{gap:13px}.expertise-grid,.credentials-grid,.writing-grid,.project-grid{grid-template-columns:1fr}.project-card-wide{grid-column:auto}.skill-card,.credential-card,.article-card,.project-card{padding:23px}.project-top,.article-top{margin-bottom:18px}.site-footer{flex-direction:column;align-items:flex-start;gap:14px}}
 @media(max-width:365px){.brand>span:last-child{display:none}.hero-headline{font-size:42px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Featured in-development project */
+.upcoming-project{grid-column:1/-1;background:linear-gradient(115deg,var(--accent-soft),var(--surface) 65%);border-color:color-mix(in srgb,var(--accent) 48%,var(--line))}
+.upcoming-project .project-top{margin-bottom:16px}
+.upcoming-project .project-status{font-size:11px;font-weight:700;padding:5px 10px;background:var(--surface);border:1px solid var(--line);border-radius:7px;color:var(--accent);white-space:nowrap}
+.upcoming-project h3{font-size:clamp(24px,3vw,34px)}
+.upcoming-project p{max-width:780px}
+.upcoming-bottom{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px;margin-top:18px}
+.upcoming-bottom .project-stack{padding-top:0;margin-top:0}
+.upcoming-bottom .text-link{white-space:normal}
