@@ -89,8 +89,9 @@ summary{cursor:pointer;font-weight:bold}details{border-top:1px solid var(--line)
 <article class="feature"><div><h2>APIBridge</h2>
 <h3>Policy-controlled API access for AI agents</h3>
 <p>APIBridge converts compatible OpenAPI contracts into Model Context Protocol (MCP) tools. Developers explicitly approve eligible GET operations, and the bridge checks approval again at invocation time.</p>
-<p>The Java 21 and Spring Boot demo separates operator and client credentials, enforces per-client quotas and bounded HTTP requests, and records correlated invocation outcomes. Its scope is a local synthetic Orders API, with in-memory policy state.</p>
-<p class="evidence">20 automated tests · Docker Compose smoke test in CI · v0.1.0 release</p>
+<p>The Java 21 and Spring Boot demo separates operator and client credentials, enforces per-client quotas and bounded HTTP requests, and records correlated invocation outcomes. HMAC-signed preview tokens bind reviewed imports to the exact contract bytes and catalog revision. The bridge validates response schemas at import and upstream payloads at execution, and advertises route-specific output schemas to MCP clients.</p>
+<p>Its scope is a local synthetic Orders API, with in-memory policy state.</p>
+<p class="evidence"><a href="https://github.com/Avi1405/apibridge/actions/runs/51109169987">24 passing automated tests · Docker Compose smoke test passed in CI ↗</a> · v0.1.0 release</p>
 <div class="links"><a href="https://github.com/Avi1405/apibridge">Source &amp; demo ↗</a><a href="https://github.com/Avi1405/apibridge/blob/main/docs/architecture.md">Architecture ↗</a><a href="https://mcpservers.org/servers/avi1405/apibridge">MCPServers.org listing ↗</a></div></div>
 <div class="demo"><small>Interactive example / Simulated</small><pre>GET /orders/{id}</pre>
 <label><input type="checkbox" id="approve"> Approve this operation</label>
